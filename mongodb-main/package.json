@@ -1,0 +1,34 @@
+{
+  "name": "learn-mongodb",
+  "version": "1.15.0",
+  "description": "Complete Guide to Learn MongoDB.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js",
+    "start": "node --watch index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manthanank/learn-mongodb.git"
+  },
+  "keywords": [
+    "mongodb"
+  ],
+  "author": "Manthan Ankolekar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/manthanank/learn-mongodb/issues"
+  },
+  "homepage": "https://github.com/manthanank/learn-mongodb#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongodb": "^7.1.1",
+    "mongoose": "^7.8.9"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
